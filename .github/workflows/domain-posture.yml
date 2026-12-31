@@ -1,0 +1,23 @@
+name: Domain Posture Reminder
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: "Domain to review"
+        required: true
+        type: string
+
+jobs:
+  report-link:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Quiescence report target
+        env:
+          TARGET_DOMAIN: ${{ inputs.domain || 'example.com' }}
+        run: |
+          echo "Domain: ${TARGET_DOMAIN}"
+          echo "Report: https://quiescence.eu/cybersecurity/report/"
+          echo "Tools:  https://quiescence.eu/cybersecurity/"
