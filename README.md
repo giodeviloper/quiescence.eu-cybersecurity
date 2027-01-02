@@ -17,3 +17,14 @@ Examples and workflows for pairing domain security checks with
 - DNS TTL and report-refresh windows (up to 24h) can delay post-fix updates.
 - Verify exact API routes and auth headers against your Quiescence account docs
   before wiring production alerts.
+
+
+# ready to run code: download free_tier_try.py and requirements.txt into a folder. Inside that folder:
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+export CYBER_RISK_API_KEY="your_key_here" (register to quiescence.eu and obtain a free key from the dashboard)
+python cyber_risk_client.py score example.com
+python cyber_risk_client.py section example.com --section cves
+python cyber_risk_client.py cve CVE-2024-3094
