@@ -19,7 +19,11 @@ Examples and workflows for pairing domain security checks with
   before wiring production alerts.
 
 
-# ready to run code: download free_tier_try.py and requirements.txt into a folder. Inside that folder:
+# ready to run code: 
+
+download examples/free_tier_try.py and examples/requirements.txt into a folder. 
+Inside that folder:
+(bash code)
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
