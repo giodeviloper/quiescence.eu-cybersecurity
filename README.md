@@ -24,11 +24,11 @@ Examples and workflows for pairing domain security checks with
 download examples/free_tier_try.py and examples/requirements.txt into a folder. <br>
 Inside that folder:<br>
 (bash code)<br>
-python -m venv .venv<br>
-source .venv/bin/activate<br>
-pip install -r requirements.txt<br>
+```python -m venv .venv```<br>
+```source .venv/bin/activate```<br>
+```pip install -r requirements.txt```<br>
 
-export CYBER_RISK_API_KEY="your_key_here" (register to quiescence.eu and obtain a free key from the dashboard)<br>
-python cyber_risk_client.py score example.com<br>
-python cyber_risk_client.py section example.com --section cves<br>
-python cyber_risk_client.py cve CVE-2024-3094<br>
+```export CYBER_RISK_API_KEY="your_key_here"``` (register to quiescence.eu and obtain a free key from the dashboard)<br>
+```python cyber_risk_client.py score example.com```<br>
+```python cyber_risk_client.py section example.com --section cves```<br>
+```python cyber_risk_client.py cve CVE-2024-3094```<br>
