@@ -21,9 +21,9 @@ Examples and workflows for pairing domain security checks with
 
 ## ready to run code: 
 
-- download examples/free_tier_try.py and examples/requirements.txt into a folder. 
-- Inside that folder:
-(bash code)
+download examples/free_tier_try.py and examples/requirements.txt into a folder. <br>
+Inside that folder:<br>
+(bash code)<br>
 python -m venv .venv<br>
 source .venv/bin/activate<br>
 pip install -r requirements.txt<br>
